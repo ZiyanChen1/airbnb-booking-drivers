@@ -1,0 +1,22 @@
+# Python cache and notebook checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Raw Inside Airbnb data (download from insideairbnb.com instead)
+*.csv.gz
+
+# Office files (PDF versions are in docs/)
+*.docx
+*.pptx
+~$*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,3 @@
+host_group,sentiment,neg_share,review_scores_rating,estimated_occupancy_l365d
+Individual (1),0.858,0.01,4.894,182.53
+Professional (2+),0.821,0.018,4.849,167.028

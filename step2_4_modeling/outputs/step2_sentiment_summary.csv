@@ -1,0 +1,14 @@
+,Review level,Listing level
+count,47321.0,2012.0
+mean,0.844,0.842
+std,0.216,0.108
+min,-0.992,-0.527
+10%,0.625,0.739
+25%,0.812,0.81
+50%,0.919,0.863
+75%,0.964,0.903
+90%,0.982,0.935
+max,0.999,0.995
+share positive,0.98,
+share neutral,0.009,
+share negative (listing: mean neg_share),0.011,0.013
