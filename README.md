@@ -1,6 +1,6 @@
 # Beyond the Stars: Do Guest Reviews Drive Airbnb Bookings for Individual and Professional Hosts?
 
-**Ziyan Chen** · MSBA 286 Capstone Project II · University of the Pacific · December 2026
+**Ziyan Chen** 
 
 📄 [Final report (PDF)](docs/MSBA%20286-Report-Ziyan%20Chen.pdf) · 📊 [Slides (PDF)](docs/MSBA%20286-Slides-Ziyan%20Chen.pdf)
 
